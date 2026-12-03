@@ -21,7 +21,7 @@ export interface BusinessConfig {
    * Set to a valid international phone number without '+' or spaces (e.g. '919876543210')
    * to enable direct WhatsApp chat links. Leave empty to show the demo notification.
    */
-  whatsappNumber: string;
+  whatsappNumber: '917078817866';
   whatsappPrefilledMessage: string;
   mapsUrl: string;
   social: {
@@ -49,7 +49,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
     shortDays: 'Mon – Sun',
     time: '8:00 AM – 10:00 PM',
   },
-  phone: '+91 00000 00000',
+  phone: '+91 70788 17866',
   email: 'hello@thepahadibrew.example',
   whatsappNumber: '',
   whatsappPrefilledMessage: 'Hi, I would like to know more about The Pahadi Brew.',
