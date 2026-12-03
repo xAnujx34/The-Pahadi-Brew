@@ -51,7 +51,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   },
   phone: '+91 70788 17866',
   email: 'hello@thepahadibrew.example',
-  whatsappNumber: '',
+  whatsappNumber: '917078817866',
   whatsappPrefilledMessage: 'Hi, I would like to know more about The Pahadi Brew.',
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Old+Rajpur+Road+Dehradun+Uttarakhand+248009',
@@ -68,5 +68,5 @@ export function getWhatsAppHref(config: BusinessConfig = BUSINESS_CONFIG): strin
     return null;
   }
   const encoded = encodeURIComponent(config.whatsappPrefilledMessage);
-  return `<a href="https://wa.me/${digits}?text=${encoded}" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>`;
+  return `https://wa.me/${digits}?text=${encoded}`;
 }
