@@ -81,7 +81,7 @@ export function DemoNotification({ notice, onClose }: DemoNotificationProps) {
           </p>
           <div className="flex items-center justify-between gap-2 pt-1">
             <span className="font-body text-[11px] text-on-surface-variant">
-              Configure <code className="text-primary">whatsappNumber</code> in config
+              Configure <code className="text-primary">+917078817866</code> in config
             </span>
             <button
               type="button"
