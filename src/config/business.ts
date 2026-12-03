@@ -68,5 +68,5 @@ export function getWhatsAppHref(config: BusinessConfig = BUSINESS_CONFIG): strin
     return null;
   }
   const encoded = encodeURIComponent(config.whatsappPrefilledMessage);
-  return `https://wa.me/${digits}?text=${encoded}`;
+  return `<a href="https://wa.me/${digits}?text=${encoded}" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>`;
 }
