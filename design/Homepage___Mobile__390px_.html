@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pahadi Brew — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52324b3fe2725978===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F4EC',
+        'espresso-brown': '#302019',
+        'muted-forest-green': '#53664D',
+        'caramel': '#C58D52',
+        'charcoal': '#222222',
+        'primary': '#302019',
+        'on-primary': '#F8F4EC',
+        'primary-container': '#56423A',
+        'on-primary-container': '#FFEDE7',
+        'secondary': '#53664D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D3E9C9',
+        'on-secondary-container': '#0F1F0C',
+        'tertiary': '#C58D52',
+        'on-tertiary': '#271811',
+        'tertiary-container': '#FFEEE0',
+        'on-tertiary-container': '#2C1600',
+        'surface': '#F8F4EC',
+        'surface-container-low': '#FEFCF8',
+        'surface-container': '#F4F0E8',
+        'surface-container-high': '#E6E2DA',
+        'on-surface': '#222222',
+        'on-surface-variant': '#4F4541',
+        'outline': '#817470',
+        'outline-variant': '#D2C3BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col relative pb-16">
+
+    <!-- 1. Slim Announcement Bar -->
+    <div class="bg-primary text-on-primary py-2 px-4 text-center border-b border-primary-container">
+      <p class="font-label text-label-sm tracking-wide" data-design-text-token="label-sm">
+        Freshly brewed, locally loved.
+      </p>
+    </div>
+
+    <!-- 2. Mobile Header + Hamburger Navigation -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-5 h-16 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 shrink-0">
+          <svg width="22" height="22" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-secondary shrink-0">
+            <path d="M4 21L11.5 9.5L16.5 16.5L20 12L24 21H4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+            <path d="M14 4C15.8 4 17 5.2 17 6.8C17 8.4 15.8 9.6 14 9.6C12.2 9.6 11 8.4 11 6.8" stroke="#C58D52" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-display text-title-lg text-primary leading-none whitespace-nowrap" data-design-text-token="title-lg">The Pahadi Brew</span>
+        </a>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="#menu" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">
+            View Menu
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-low text-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" class="hidden border-t border-outline-variant bg-surface-container-low px-5 py-4 flex flex-col gap-3">
+        <a href="#home" aria-current="page" class="font-label text-label-lg text-primary py-1.5 border-l-2 border-tertiary pl-3" data-design-text-token="label-lg">Home</a>
+        <a href="#menu" class="font-label text-label-lg text-on-surface-variant py-1.5 pl-3" data-design-text-token="label-lg">Menu</a>
+        <a href="#story" class="font-label text-label-lg text-on-surface-variant py-1.5 pl-3" data-design-text-token="label-lg">Our Story</a>
+        <a href="#gallery" class="font-label text-label-lg text-on-surface-variant py-1.5 pl-3" data-design-text-token="label-lg">Gallery</a>
+        <a href="#visit" class="font-label text-label-lg text-on-surface-variant py-1.5 pl-3" data-design-text-token="label-lg">Visit Us</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 3. Stacked Hero Content -->
+      <section id="home" class="px-5 pt-8 pb-10 flex flex-col gap-6">
+        <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZbSyRaW8_jlIDlm-zgAwgIGDSgs0xrIgWQ7OTQECoeIgivVuK8Yujy_7f5Gk5DRKTnNR6Txeg9FOzvSYdmtC3xajFYSzUY_AaNOi023GlwjWEfX_6lNBpgIoJdrLVdA5FFfTp95PDZ1fmHhRolEm5s8UNhOq6BJ2fEzMCuZGupTE0ZzPHCUay8tyBTIglOJup7USrbiPguIJ2mKnvltc3GvKD3P6l4zGWWxVGOTPTtrTSecX4Fta-DP0" alt="Artisan pour-over and espresso at The Pahadi Brew" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="5e57fe9c1c88e4ab===../../images/hero_coffee_pour.jpg">
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">
+            Rajpur Foothills · Dehradun
+          </span>
+          <h1 class="font-display text-display-lg-mobile text-primary text-balance" data-design-text-token="display-lg-mobile">
+            A Little Mountain Magic in Every Cup
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Small-batch Himalayan arabica, slow-steeped cold brews, and warm cedarwood mornings in Dehradun.
+          </p>
+          <div class="flex flex-col gap-3 pt-1">
+            <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg whitespace-nowrap">
+              <span data-design-text-token="label-lg">Explore Our Menu</span>
+            </a>
+            <a href="#visit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-primary text-primary bg-transparent font-label text-label-lg whitespace-nowrap">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-lg">Get Directions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Signature Favourites -->
+      <section class="bg-surface-container-low border-y border-outline-variant px-5 py-10">
+        <div class="flex flex-col gap-1.5 mb-6">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">House Favourites</span>
+          <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Signature Favourites</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex bg-surface border border-outline-variant rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLCGN9cl60D63fqR0p_Is_0MhTmkG9spcNIdr4NcY2fn0uapKbTo1C08l1MCFBamAcswtstd1TqGoO2Li0PUos1s4iiAISmKDhsDE3cBR5O9LAXkYynVOtsMpi5KikINCHeTRKBuRlxWDCvsxmXSCNarGDxZ82SY0kZVFz-DibMWhBvkdFZqcU4v7TA9_5dbq9Vgr2pUaoN_kArNWHIsS52GmcLZvKyKmsL5Vvx2q5mDRYN0vqC_9U" alt="Cappuccino" class="w-24 h-24 object-cover shrink-0" data-stitch-original-src="bc45e85681547d0b===../../images/sig_cappuccino.jpg">
+            <div class="p-3.5 flex flex-col justify-between flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Cappuccino</h3>
+                <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹149</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Double-shot espresso, velvety microfoam.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex bg-surface border border-outline-variant rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDORT6NGqZzlySJttmNMvrSkfhu1fKTVUAzub6ce9eBK0Zayp255T2BUPSZFGIpSvdjFYEjnuOep-WNgMGLMSQLTvR8jglsQ-UetzRyJk4LZZTCnx__l_uP_CC9l22Vzlr2qSQH6340tUwo-mFqYxxAdIvBOX12NgPuaCwXsVoWmKMJfMBMsY4hYQazo0phTH0ayGBbgw9sFY5hOGdx_F6NQ7oVAcD57r-UhESdcaPY9gZCT4hqhHed86rkvh0" alt="Hazelnut Latte" class="w-24 h-24 object-cover shrink-0" data-stitch-original-src="f1077609ae45535a===../../images/sig_hazelnut_latte.jpg">
+            <div class="p-3.5 flex flex-col justify-between flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Hazelnut Latte</h3>
+                <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹189</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">House hazelnut praline &amp; silky milk.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex bg-surface border border-outline-variant rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlWnzp4_MfAU6Gf4-RulFSh97ohLo2utGgryP5sjdiZPxZIzwQWspkUtIfoZsuW3rb2bLfkxwnsY6EJuCTWWEbv8DfoZMXmR8bzejgkGzdbMtgJSL8nLrnFqdCeqmw1QOMfoN-wRl8tMXraoxdcZxu3eZDgeA27yLB4geO70rrTAmU8F3JyRU0c3nEsYjzetL50yDGc2h0vNVXIX13A-_n3Zfy1pZDv2ypH9dm8WshGPT5U2SSQxp0" alt="Himalayan Cold Brew" class="w-24 h-24 object-cover shrink-0" data-stitch-original-src="5b7f968951912dbf===../../images/sig_cold_brew.jpg">
+            <div class="p-3.5 flex flex-col justify-between flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Himalayan Cold Brew</h3>
+                <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹199</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">18-hour cold-steeped over hand-cut ice.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex bg-surface border border-outline-variant rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdkDIkfYxRbSaxnRyNuj8gzddak9dVJx8dYI6QJlIuuiJ2_-9ySVuFNMq9bTbTCGTGmzw1biTadMBIUWxp3TJ2-Qkww9-wGtu0mPMwnxAkb5Ec5HIK_m0fPha4NMFrsLresAaE-F6nDdtqdTF-2hnTQLEsxKwHp_JlIp7D91kbgWezH8pKYMp76kdNO1gruqFayWWBwmS5pVHaOx8wHXEI999QPrhBuBSHmP2TaaxNjH9_pewAyTZ-" alt="Chocolate Croissant" class="w-24 h-24 object-cover shrink-0" data-stitch-original-src="7441f9922ea4b54e===../../images/sig_croissant.jpg">
+            <div class="p-3.5 flex flex-col justify-between flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Chocolate Croissant</h3>
+                <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹129</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Cultured-butter pastry, 70% dark chocolate.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Horizontally Scrollable Menu Categories -->
+      <section id="menu" class="px-5 py-10">
+        <div class="flex flex-col gap-1.5 mb-5">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">Bar &amp; Bakehouse</span>
+          <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Our Full Menu</h2>
+        </div>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Menu categories" class="flex items-center gap-2 overflow-x-auto pb-3 border-b border-outline-variant">
+            <button role="tab" id="m-tab-coffee" aria-selected="true" aria-controls="m-panel-coffee" tabindex="0" class="m-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Coffee</span>
+            </button>
+            <button role="tab" id="m-tab-cold" aria-selected="false" aria-controls="m-panel-cold" tabindex="-1" class="m-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-md">
+              <span data-design-text-token="label-md">Cold Beverages</span>
+            </button>
+            <button role="tab" id="m-tab-snacks" aria-selected="false" aria-controls="m-panel-snacks" tabindex="-1" class="m-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-md">
+              <span data-design-text-token="label-md">Snacks</span>
+            </button>
+            <button role="tab" id="m-tab-desserts" aria-selected="false" aria-controls="m-panel-desserts" tabindex="-1" class="m-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-md">
+              <span data-design-text-token="label-md">Desserts</span>
+            </button>
+          </div>
+
+          <div role="tabpanel" id="m-panel-coffee" aria-labelledby="m-tab-coffee" tabindex="0" class="m-menu-panel pt-5 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Cappuccino</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Double-shot espresso, steamed microfoam.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹149</span>
+            </div>
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Hazelnut Latte</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Toasted hazelnut praline, silky milk.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹189</span>
+            </div>
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Pahadi Pour-Over (V60)</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Light roast, floral stone-fruit notes.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹169</span>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="m-panel-cold" aria-labelledby="m-tab-cold" tabindex="0" class="m-menu-panel hidden pt-5 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div>
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Himalayan Cold Brew</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">18-hour slow steep over hand-cut ice.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹199</span>
+            </div>
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div>
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Rhododendron Iced Cooler</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Buransh flower cordial &amp; sparkling spring water.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹159</span>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="m-panel-snacks" aria-labelledby="m-tab-snacks" tabindex="0" class="m-menu-panel hidden pt-5 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div>
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Herb Sourdough Toast</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Whipped ricotta, roasted tomatoes, thyme oil.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹219</span>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="m-panel-desserts" aria-labelledby="m-tab-desserts" tabindex="0" class="m-menu-panel hidden pt-5 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3 p-4 rounded-md border border-outline-variant bg-surface-container-low">
+              <div>
+                <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Chocolate Croissant</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cultured-butter pastry, 70% dark chocolate.</p>
+              </div>
+              <span class="font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">₹129</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Our Story -->
+      <section id="story" class="bg-primary text-on-primary px-5 py-12 flex flex-col gap-6">
+        <div class="rounded-md overflow-hidden border border-primary-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcLVcKFzVZjMaXxwJE9MsIcg2ESV5ljGaglMrHxsB8jelmpPd6pmnQFufakmNr95gti-YG9c8fMgiIBJaOpGgTIrBA7ve7lPmrI1Xj1RsLKJskP_4gywWR3JK28rII2KUnY98d17iCqBfbQdK-YrVmGny8i7PhS3A2cTfVDy8WTk-O3NGx3CB2MV05fwI5SIbYw6pOPTiJxny7uuA9vMssalYEijtUZ1A6_oGTTKkFtJq66YpahTSTmw" alt="Mountain-inspired cedarwood café interior" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="c2da42bff07fe860===../../images/story_interior.jpg">
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="font-label text-label-sm text-tertiary uppercase tracking-widest" data-design-text-token="label-sm">Our Story</span>
+          <h2 class="font-display text-display-md-mobile text-on-primary text-balance" data-design-text-token="display-md-mobile">
+            Built for Slow Mornings in the Foothills
+          </h2>
+          <p class="font-body text-body-md text-on-primary-container text-pretty" data-design-text-token="body-md">
+            Born out of a fondness for quiet Dehradun winters and unhurried conversation, The Pahadi Brew pairs single-estate Indian coffee with local mountain warmth.
+          </p>
+        </div>
+      </section>
+
+      <!-- 7. Compact Masonry Gallery -->
+      <section id="gallery" class="px-5 py-10">
+        <div class="flex flex-col gap-1.5 mb-5">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">Inside the Café</span>
+          <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Moments in Warm Light</h2>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCP-6afnFPO1VvLiPGHyGJWPq1C7BK7x135znlH4XmW1QAmRR-RHAiF04jgv0NiZ6gBQ8KLHm8uNeNNK2pINUXkbROi8rTstd5vACLzCIQEbvczVnGayISu5FYRBdqZG4bkHsHTfksl_MVOgPdB2Mhxl9PaRwmEXcakN4aieXlRDcve0ResAtS4zNQa6NIa9N0o_-QA7U5CYqCoP_78MUeXe4nK7uOAMlxA7_LjBYZUGoEW_zbC96vv" alt="Roasted coffee beans" class="w-full aspect-[3/4] object-cover rounded-md border border-outline-variant" data-stitch-original-src="a06c6b7461eb20e4===../../images/gallery_beans.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBq8n2bgxFamUFc6Cyscx2-1wyVY4naqWZVECIkMNbMtWTxY7NHvAqkpVGuuoeZJxycUmx8k8Z-60qBZ4MTw1uzO21su9ghcZ0jlJ-5WT8Afp6lT9ghNMrhzuOTebUU0fsxuK9jIH4W4EiUp5_jt06knjT-t4Gk2_Djm7VfRish3CpjK_KupErNzH-LobtQt_qiGVW-uVvgDQBwhAymFSWhzuOxc4n81c70VGA8ImLjEl9SA1bg_X04eA" alt="Barista steaming milk" class="w-full aspect-[3/4] object-cover rounded-md border border-outline-variant" data-stitch-original-src="b9eb21248b3cd077===../../images/gallery_barista.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgt9Vw9Gw_FIH2RWk0UjcyXRMKScv2LauuBaEWHHeRHwjzrWdqJ-rJFSq1WKe4Q51UfqELNnYuym-myimcXL1fxbYWrbCIUGE_QEbV9WOxAj4LmFChY25RPWRz53-bEFPWpwnUEguaQWsQJ6irbxKw1Yd_JZpaVBYK2D8HKS0VIwTE0MG_3xjjv0Lj-9cX0VkUiSS8e-pfFlVhO7LhO4dSrctP8UMLcT5n4eJ531NEQqxERuzyHkZX8WM" alt="Sunlit terrace" class="col-span-2 w-full aspect-[16/9] object-cover rounded-md border border-outline-variant" data-stitch-original-src="cbd632c9b2abf04b===../../images/gallery_terrace.jpg">
+        </div>
+      </section>
+
+      <!-- 8. Sample Testimonials -->
+      <section class="bg-surface-container-low border-y border-outline-variant px-5 py-10">
+        <div class="flex flex-col gap-1.5 mb-5">
+          <span class="font-label text-label-sm text-secondary uppercase tracking-widest" data-design-text-token="label-sm">Sample Testimonials</span>
+          <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Words from the Terrace</h2>
+        </div>
+        <div class="flex flex-col gap-4">
+          <article class="p-5 bg-surface border border-outline-variant rounded-md flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-sm bg-surface-container text-on-surface-variant font-label text-label-sm uppercase" data-design-text-token="label-sm">Sample Review</span>
+              <span class="px-2 py-0.5 rounded-sm bg-tertiary-container text-on-tertiary-container font-label text-label-md tabular-nums" data-design-text-token="label-md">5.0 ★</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">&#34;Quiet mornings on the cedar terrace with a Himalayan Cold Brew feel like a world away from the city rush.&#34;</p>
+            <span class="font-title text-title-md text-primary" data-design-text-token="title-md">Ananya Rawat · Dehradun</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. Visit Us -->
+      <section id="visit" class="px-5 py-10">
+        <div class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-5">
+          <div>
+            <span class="font-label text-label-sm text-secondary uppercase tracking-widest block mb-1" data-design-text-token="label-sm">Visit Us</span>
+            <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Find Us in Dehradun</h2>
+          </div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3RRe3wc84Ije3yJQeWf7iQvsyHKqoa58_D3H89QOHsND1EE25C3swdj_Z4AKyNBGKBLajNc629bYlELBhgx7OwUlp_EfN2cO8zQZH5MoVWZdStk0QZZJKjYx1rEX-0REABCq7RbA6KOLGT7stth04BAInjDF-05kk2LifFSrU-BUFmt31HD8EAnTZy6GtLj2JZJeF1pdTo7RwzDsuPY3brdI7ejHV1-oixVrwvqxJaFeMMf7A0JGOt6I" alt="Map placeholder for Old Rajpur Road, Dehradun" class="w-full aspect-[16/9] object-cover rounded border border-outline-variant" data-stitch-original-src="71ee57a33d444432===../../images/dehradun_map_art.jpg">
+          <div class="flex flex-col gap-3 text-body-md">
+            <div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">Fictional Address Placeholder</span>
+              <p class="text-primary" data-design-text-token="body-md">Plot 14, Old Rajpur Road, Foothill Lane, Dehradun 248009</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase block" data-design-text-token="label-sm">Opening Hours</span>
+              <p class="text-primary tabular-nums" data-design-text-token="body-md">Daily · 8:00 AM – 10:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="bg-primary text-on-primary px-5 py-8 flex flex-col gap-4">
+      <span class="font-display text-headline-sm text-on-primary" data-design-text-token="headline-sm">The Pahadi Brew</span>
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">A Little Mountain Magic in Every Cup · Dehradun</p>
+      <div class="pt-4 border-t border-primary-container flex flex-col gap-1">
+        <span class="font-label text-label-sm text-on-primary-container opacity-80" data-design-text-token="label-sm">Concept Website — Fictional Independent Café</span>
+      </div>
+    </footer>
+
+    <!-- Small Sticky WhatsApp Enquiry Button -->
+    <a href="#visit" aria-label="WhatsApp Enquiry" class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-secondary text-on-secondary font-label text-label-md shadow-md border border-on-secondary/20 whitespace-nowrap">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-md">WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var expanded = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', String(!expanded));
+          drawer.classList.toggle('hidden');
+        });
+      }
+      var tabs = document.querySelectorAll('.m-menu-tab');
+      var panels = document.querySelectorAll('.m-menu-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.className = 'm-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-md';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.className = 'm-menu-tab shrink-0 whitespace-nowrap px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md';
+          panels.forEach(function (p) {
+            if (p.id === targetId) p.classList.remove('hidden');
+            else p.classList.add('hidden');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

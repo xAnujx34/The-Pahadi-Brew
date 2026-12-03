@@ -1,0 +1,130 @@
+Act as a senior frontend developer, UI/UX engineer and website performance specialist.
+Build a complete, production-quality, responsive café website named "The Pahadi Brew" using the attached Google Stitch design as the primary visual reference.
+Do not redesign or simplify the reference unnecessarily. Preserve its typography, colours, spacing, visual hierarchy and layout.
+TECH STACK:
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React icons
+- Lightweight CSS animations
+- Static local data
+- No paid APIs or unnecessary backend dependencies
+BRAND:
+Name: The Pahadi Brew
+Location: Dehradun, Uttarakhand
+Tagline: A Little Mountain Magic in Every Cup
+Currency: INR
+Theme: Premium artisan mountain café
+IMPLEMENT THE FOLLOWING:
+1. HEADER
+- Custom typography-based logo.
+- Responsive desktop navigation.
+- Mobile hamburger menu.
+- Sticky navigation with subtle background transition.
+- Smooth scrolling to corresponding sections.
+- Active navigation state based on the visible section.
+2. HERO SECTION
+- High-quality café and coffee photography.
+- Editorial heading and supporting description.
+- Explore Our Menu button that scrolls to the menu.
+- Get Directions button using a configurable map URL.
+- Subtle entrance animations.
+3. SIGNATURE FAVOURITES
+Create visually appealing product cards containing:
+- Image
+- Product name
+- Description
+- Price in INR
+- Vegetarian indicator where appropriate
+Products:
+- Cappuccino: ₹149
+- Hazelnut Latte: ₹189
+- Himalayan Cold Brew: ₹199
+- Chocolate Croissant: ₹129
+4. INTERACTIVE MENU
+Create at least 20 realistic menu items across:
+- Coffee
+- Cold Beverages
+- Snacks
+- Desserts
+Implement functional category filtering without refreshing the page.
+Include product names, short descriptions, prices and dietary indicators.
+Store all menu data separately so the business owner can easily update prices and products.
+5. OUR STORY
+Create an editorial section explaining the fictional café's mountain-inspired identity.
+Use balanced image-and-text composition.
+6. GALLERY
+- Responsive masonry-style image gallery.
+- Clickable images.
+- Fullscreen lightbox.
+- Previous and next image controls.
+- Escape key support.
+- Proper close button.
+7. SAMPLE REVIEWS
+Create three illustrative customer testimonials.
+Clearly label these as demo content. Do not present fabricated testimonials as authentic customer reviews.
+8. VISIT US
+- Configurable business address.
+- Opening hours.
+- Business phone placeholder.
+- Interactive map placeholder.
+- Get Directions CTA.
+- WhatsApp enquiry button.
+9. WHATSAPP INTEGRATION
+Use a central configuration value for the business WhatsApp number.
+Prepare a prefilled message:
+"Hi, I would like to know more about The Pahadi Brew."
+If no real number is configured, show an informative demo notification instead of contacting a random number.
+10. FOOTER
+- Logo and brand description.
+- Quick navigation links.
+- Opening hours.
+- Social media placeholders.
+- Dynamic copyright year.
+- Discreet "Concept website — portfolio demonstration" text.
+DESIGN REQUIREMENTS:
+- Warm ivory, espresso brown, forest green and caramel palette.
+- Playfair Display headings.
+- DM Sans body typography.
+- Natural, sophisticated café photography.
+- Smooth but restrained transitions.
+- Consistent button design.
+- No unnecessary gradients.
+- No excessive card layouts.
+- No generic AI-generated marketing language.
+RESPONSIVENESS:
+- Support screen widths from 320px to 1920px.
+- No horizontal overflow.
+- Mobile-friendly navigation and menu filters.
+- Minimum 44px touch targets for primary controls.
+- Ensure floating WhatsApp button does not cover content.
+SEO AND ACCESSIBILITY:
+- Semantic HTML.
+- Logical heading hierarchy.
+- Page title and meta description.
+- Open Graph metadata.
+- Descriptive image alt text.
+- Keyboard-accessible controls.
+- Visible focus states.
+- Respect prefers-reduced-motion.
+PERFORMANCE:
+- Lazy-load below-the-fold images.
+- Use optimized image sizes.
+- Prevent unnecessary re-renders.
+- Minimize dependencies.
+- Avoid expensive animations.
+PROJECT STRUCTURE:
+Organize the project into reusable components, data files and configuration files.
+Create a single business configuration file containing:
+- Business name
+- Address
+- Phone
+- WhatsApp number
+- Social links
+- Opening hours
+- Google Maps URL
+Use properly licensed images or replaceable local placeholders. Provide fallback images where necessary.
+Do not add authentication, payment gateways, AI chatbots or food ordering systems.
+All visible interactive controls must work. Clearly indicate any demonstration-only functionality.
+Generate all required project files and a README containing local development, build, configuration and static deployment instructions.
+Test and fix build errors, broken links, responsiveness issues and console errors before considering the website complete. You can hotlink images from the html

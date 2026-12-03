@@ -1,0 +1,6 @@
+{
+  "name": "The Pahadi Brew",
+  "description": "A Little Mountain Magic in Every Cup — independent artisan mountain café concept in Dehradun, Uttarakhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,30 @@
-<div align="center">
+# The Pahadi Brew — Dehradun
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive artisan mountain café website for **The Pahadi Brew** (*"A Little Mountain Magic in Every Cup"*), set in the Rajpur foothills of Dehradun, Uttarakhand.
 
-  <h1>Built with AI Studio</h2>
+## Local Development
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+The development server starts on port `3000`.
 
-</div>
+## Production Build & Type Check
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+Static production assets are emitted to `dist/` and can be deployed to any static host (Vercel, Netlify, Cloudflare Pages, or GitHub Pages).
+
+## Business & Menu Configuration
+
+- **Business details, hours, maps & WhatsApp**: Edit `src/config/business.ts` (`BUSINESS_CONFIG`).
+  - Set `whatsappNumber` (e.g. `'919876543210'`) to open `wa.me` directly with the prefilled enquiry message. When left blank, clicking WhatsApp displays an informative demo notification instead of contacting a placeholder number.
+  - Update `mapsUrl`, `address`, `hours`, `phone`, and `social` links in the same file.
+- **Menu items & INR pricing**: Edit `src/data/menu.ts` (`SIGNATURE_FAVOURITES` and `MENU_ITEMS`).
+- **Gallery & sample testimonials**: Edit `src/data/gallery.ts` and `src/data/reviews.ts`.
